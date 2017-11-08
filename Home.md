@@ -1,0 +1,3 @@
+# Experiments with status badging
+
+Here we'll experiment with status badging by adding in a badge that shows the build status from Travis CI for the Arel project. This will show green when tests are passing for the Arel project, or red when they are not.
